@@ -3,7 +3,7 @@
 
 **1) Modificamos el archivo styles.xml**
 
-// Modificamos esta linea <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+Cambiamos DarkActionBar por NoActionBar
 
 **2) Creamos el layout toolbar.xml**
 
