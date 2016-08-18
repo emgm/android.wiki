@@ -24,7 +24,7 @@ Cambiamos DarkActionBar por NoActionBar
 
 </android.support.v7.widget.Toolbar>
 
-**3) incluimos el layout toolbar **
+**3) incluimos el layout toolbar**
 
 
  <include layout="@layout/toolbar"
