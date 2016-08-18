@@ -1,0 +1,2 @@
+# Guia de comandos generales
+
