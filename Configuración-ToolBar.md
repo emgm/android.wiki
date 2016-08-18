@@ -81,13 +81,16 @@ Debemos tener en cuenta los siguientes aspecto
 ### 5.1) Incluir librerías necesarias
 
 import android.support.v7.widget.Toolbar;
+
 import android.view.Menu;
+
 import android.view.MenuItem;
 
 ### 5.2)  Crear objeto
 
  Toolbar my_ToolBar = (Toolbar) findViewById(R.id.myToolBar);
-        setSupportActionBar(my_ToolBar); // se da soporte para todas las versiones
+ 
+setSupportActionBar(my_ToolBar); // se da soporte para todas las versiones
 
 ### 5.3) Crear metodos
 
