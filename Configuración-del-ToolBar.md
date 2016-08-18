@@ -1,4 +1,4 @@
-# Configuración del toolbar
+# Guia de Configuración 
 
 
 **1) Modificamos el archivo styles.xml**
