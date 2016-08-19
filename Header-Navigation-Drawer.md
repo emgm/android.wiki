@@ -32,6 +32,8 @@
 
 </LinearLayout>
 
-# incluimos el archivo header_navigation_drawer.xml en el layout principal del navigation drawable
+# incluimos el archivo header_navigation_drawer.xml 
+
+Se incluye en el layout principal del navigation drawable
 
 app:headerLayout="@layout/header_navigation_drawer"
