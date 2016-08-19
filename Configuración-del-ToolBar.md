@@ -63,15 +63,7 @@ Archivo menu_toolbar.xml
 
         />
 
-    <item
-
-        android:id="@+id/menu_search"
-        android:title="@string/menu_search"
-        android:icon="@drawable/ic_search"
-        app:showAsAction="ifRoom|collapseActionView"
-        app:actionViewClass="android.support.v7.widget.SearchView"
-
-        />
+    
 
 
 </menu>
@@ -143,3 +135,25 @@ setSupportActionBar(my_ToolBar); // se da soporte para todas las versiones
 
 import android.widget.Toast;
 
+
+### 5.3) Añadir action search al toolbar
+
+Para añadir esta opcion hacemos los siguentes pasos en el archivo menu_toolbar.xml:
+
+**5.3.1) añadimos el icono en el directorio drawable y creamos la variable en el archivo string**
+
+**5.3.2) añadimos la siguiente linea  en el encabezado**
+
+ xmlns:app="http://schemas.android.com/apk/res-auto"
+
+**5.3.3) añadimos**
+
+<item
+
+        android:id="@+id/menu_search"
+        android:title="@string/menu_search"
+        android:icon="@drawable/ic_search"
+        app:showAsAction="ifRoom|collapseActionView"
+        app:actionViewClass="android.support.v7.widget.SearchView"
+
+        />
