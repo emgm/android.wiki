@@ -67,7 +67,7 @@ Este va a contener los item del menu del navigation
         android:layout_height="match_parent"
         app:menu="@menu/menu_navigation"
         android:layout_gravity="start"
-        >
+        />
 
 
     </android.support.design.widget.NavigationView>
