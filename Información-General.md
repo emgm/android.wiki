@@ -1,4 +1,4 @@
-#  Guia de comandos generales
+
 
 ## Hacer que el menu del navigation drawer ocupe toda la pantalla
 
@@ -19,3 +19,14 @@
 
 app:theme="@style/myStyle"
 
+## Metodo para bloquiara boton hacia atras
+
+@Override
+    public void onBackPressed() { }
+       
+
+
+**Nota:** 
+Si se quiere que al hacer en boton hacia atras se salga de la aplicacion utilizamos la siguiente linea de codigo
+
+moveTaskToBack(true);
