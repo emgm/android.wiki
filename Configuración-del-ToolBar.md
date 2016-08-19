@@ -35,6 +35,8 @@ Cambiamos DarkActionBar por NoActionBar
 
 **4) Creamos el archivo del menu**
 
+Archivo menu_toolbar.xml
+
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
