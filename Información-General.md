@@ -11,6 +11,8 @@
 
 ## Para cambiar el color de las letras del menu de opciones 
 
+//
+
 <style name="mystyle">
 
         <item name="android:textColor">#FF0000</item>
