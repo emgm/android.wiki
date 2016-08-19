@@ -51,6 +51,10 @@ Este va a contener los item del menu del navigation
         android:orientation="vertical"
 
         >
+ <include layout="@layout/toolbar"
+
+            android:id="@+id/myToolBar"
+            />
 
         <TextView
             android:layout_width="wrap_content"
