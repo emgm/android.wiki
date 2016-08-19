@@ -141,4 +141,5 @@ setSupportActionBar(my_ToolBar); // se da soporte para todas las versiones
 
 **Nota:** la libreria Toast se requiere si se va hacer pruebas mostrando un mensaje emergente al hacer clic en las opciones del menu
 
+import android.widget.Toast;
 
