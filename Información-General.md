@@ -49,6 +49,7 @@ moveTaskToBack(true);
 **Nota** Para esto se necesitan las librerias
 
 import android.content.Intent;
+
 import android.view.View;
 
 ## Librerias
@@ -60,6 +61,7 @@ import android.support.design.widget.NavigationView;
 import android.support.v4.view.GravityCompat;
 
 import android.view.View;
+
 import android.widget.TextView;
 
 import android.content.Intent;
