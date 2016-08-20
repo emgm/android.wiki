@@ -31,7 +31,33 @@ Si se quiere que al hacer en boton hacia atras se salga de la aplicacion utiliza
 
 moveTaskToBack(true);
 
+## Comunicacion entre actividades
+
+1) Se crea el en el xml **android:onClic="submitOrder"**
+2) Se instancia la clase de la actividad **setContentView(R.layout.activity_main2);**
+3) Se crea el metodo 
+
+ public void submitOrder(View view){
+
+        Intent ListSong = new Intent(getApplicationContext(), Main2Activity.class);
+
+        startActivity(ListSong);
+    }
+
+**Nota** Para esto se necesitan las librerias
+
+import android.content.Intent;
+import android.view.View;
 
 ## Librerias
 
 import android.widget.Toast;
+
+import android.support.design.widget.NavigationView;
+
+import android.support.v4.view.GravityCompat;
+
+import android.view.View;
+import android.widget.TextView;
+
+import android.content.Intent;
