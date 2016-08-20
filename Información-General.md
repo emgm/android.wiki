@@ -30,3 +30,8 @@ app:theme="@style/myStyle"
 Si se quiere que al hacer en boton hacia atras se salga de la aplicacion utilizamos la siguiente linea de codigo
 
 moveTaskToBack(true);
+
+
+## Librerias
+
+import android.widget.Toast;
