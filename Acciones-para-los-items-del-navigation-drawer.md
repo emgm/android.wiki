@@ -21,7 +21,8 @@ implements NavigationView.OnNavigationItemSelectedListener
 ## Debemos crear un metodo en el que se especificaran las acciones de cada item
 
  @Override
-    public boolean onNavigationItemSelected(MenuItem item){
+    
+public boolean onNavigationItemSelected(MenuItem item){
 
 
         switch(item.getItemId()){
@@ -36,3 +37,12 @@ implements NavigationView.OnNavigationItemSelectedListener
         return false;
 
     }
+
+**Nota** Importamos la siguiente libreria
+
+import android.support.design.widget.NavigationView;
+
+
+## Cerrando el navigationView al hacer clic en el item
+
+import android.support.v4.view.GravityCompat;
