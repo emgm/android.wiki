@@ -34,7 +34,9 @@ moveTaskToBack(true);
 ## Comunicacion entre actividades
 
 1) Se crea el en el xml **android:onClic="submitOrder"**
+
 2) Se instancia la clase de la actividad **setContentView(R.layout.activity_main2);**
+
 3) Se crea el metodo 
 
  public void submitOrder(View view){
