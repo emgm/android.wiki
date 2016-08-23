@@ -13,7 +13,7 @@ android:icon="@mipmap/ic_notification"
   <item
 
        android:id="@+id/opcion_nav3"
-       android:text="more..."
+       android:title="more..."
        >
 
        <menu>
