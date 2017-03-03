@@ -101,8 +101,6 @@ Objetos ->
 
 DrawerLayout myDrawerLayout = (DrawerLayout) findViewById(R.id.drawerLayout);
 
-DrawerLayout myDrawerLayout = (DrawerLayout) findViewById(R.id.drawerLayout);
-
 toggle = new ActionBarDrawerToggle(this, myDrawerLayout, R.string.open, R.string.close);
 
 myDrawerLayout.addDrawerListener(toggle);
