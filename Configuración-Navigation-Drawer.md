@@ -95,7 +95,7 @@ import android.support.v7.app.ActionBarDrawerToggle;
 
  Variable -> 
 
-ActionBarDrawerToogle toogle;
+ActionBarDrawerToggle toggle;
 
 Objetos -> 
 
